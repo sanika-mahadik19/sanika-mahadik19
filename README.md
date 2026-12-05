@@ -39,25 +39,24 @@ I'm a Computer Science Engineering student passionate about software development
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sanika-mahadik19&show_icons=true&theme=tokyonight)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sanika-mahadik19&show_icons=true&theme=tokyonight&hide_border=true)
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=sanika-mahadik19&theme=tokyonight)
+![GitHub Streak](https://streak-stats.demolab.com/?user=sanika-mahadik19&theme=tokyonight)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sanika-mahadik19&layout=compact&theme=tokyonight)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sanika-mahadik19&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
 
 ## 🚀 Featured Projects
 
 - **Dependency Time Machine** – Project focused on dependency analysis and visualization.
-- **DataVault** – AI-powered data security project.
 - **AI Resume Placement Assistant** – AI-based resume and placement assistance.
 
 ---
 
 ## 🏆 My GitHub Contribution Graph
 
-![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=sanika-mahadik19&theme=tokyo-night)
+![Contribution Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=sanika-mahadik19&theme=tokyo-night)
 
 ---
 
