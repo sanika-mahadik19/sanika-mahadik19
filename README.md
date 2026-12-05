@@ -42,15 +42,20 @@ I'm a Computer Science Engineering student passionate about software development
 ## 📊 GitHub Stats
 
 <p align="left">
-  <img width="500" src="https://github-readme-stats.vercel.app/api?username=sanika-mahadik19&show_icons=true&theme=dark&hide_border=true&include_all_commits=true" />
+  <img width="500"
+    src="https://github-stats-extended.vercel.app/api?username=sanika-mahadik19&show_icons=true&theme=dark&hide_border=true&include_all_commits=true"
+  />
 </p>
 
 <p align="left">
   <img width="500" src="https://streak-stats.demolab.com/?user=sanika-mahadik19&theme=dark&hide_border=true" />
 </p>
 
+<!-- Top Languages -->
 <p align="left">
-  <img width="350" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sanika-mahadik19&layout=compact&theme=dark&hide_border=true&langs_count=6" />
+  <img width="350"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=sanika-mahadik19&layout=compact&theme=dark&hide_border=true&langs_count=6"
+  />
 </p>
 
 ---
